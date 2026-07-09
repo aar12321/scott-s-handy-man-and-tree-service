@@ -1,0 +1,37 @@
+{
+  "business": "Scott's Handy Man and Tree Service",
+  "vertical": "services",
+  "category": "Handyman / tree",
+  "city": "Rock Hill SC",
+  "slug": "scott-s-handy-man-and-tree-service",
+  "art_direction": "Charcoal + safety yellow; contractor-ready clarity",
+  "theme_key": "charcoal-safety",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A1A1A",
+    "paper": "#FAFAF8",
+    "accent": "#F5A623",
+    "secondary": "#2D9CDB"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(803) 982-0732",
+    "address": "321 Long St, Rock Hill SC 29730",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
